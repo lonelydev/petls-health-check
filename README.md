@@ -44,3 +44,18 @@ You can run a survey using whatever tool of choice. But it is recommended that y
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+## How to use in Google Sheets
+
+These are instructions to make sure the script will work straight out of the box.
+
+1. Open your sheet with responses. Ensure that the sheet is named `Responses`.
+2. Go to `Extensions` > `Apps Script`
+3. This opens a new window where you can paste the code like follows.
+![Apps Script with Code](petals-apps-script.png)
+4. Click Save Project to Drive icon
+5. Go back to Spreadsheet and refresh tab
+6. You'll see a `PETALS Analysis` button next to the `Help` menu. Click and follow instructions.
+7. The script will create a `PETALSHistory` sheet with the scores and charts
+
+Enjoy
